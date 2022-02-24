@@ -141,7 +141,7 @@ board = arancino_volante
 framework = arduino
 lib_archive = no
 platform_packages =
-    smartme-io/framework-arduinoarancinonrf52@http://download.smartme.io/artifactory/framework-arduino-nrf52-arancino-snapshot/1.0.0/framework-arduino-nrf52-arancino-1.0.0.tar.bz2
+    smartme-io/framework-arduinoarancinonrf52@http://download.smartme.io/artifactory/framework-arduino-nrf52-arancino/1.0.0/framework-arduino-nrf52-arancino-1.0.0.tar.bz2
 ```
 
 l'utente potrá quindi modificare a proprio piacimento i valori su questa base e poi lanciare la build del firmware, da riga di comando o da VSCode stesso selezionando l'ambiente di build.
